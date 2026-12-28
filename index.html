@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مكتبة المصاحف الصوتية | CITYTECH</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
@@ -21,7 +23,7 @@ input{background:var(--bg);color:var(--text);border-color:var(--gold);width:100%
 header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 5vw;position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--gold);z-index:5}
 #logo{display:flex;align-items:center;gap:10px;cursor:pointer;user-select:none;font-weight:800}
 #mark{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;overflow:hidden}
-#mark img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+#mark img{width:100%;height:100%;object-fit:cover}
 .hero{position:relative;text-align:center;padding:60px 5vw 190px;background:linear-gradient(#0a0f2c,#1c4a78);color:#fff;overflow:hidden}
 :root[data-theme=light] .hero{background:linear-gradient(#8fcdf0,#fdf0cf);color:#14213d}
 .hero h1{font-size:clamp(2rem,6vw,4rem)}
@@ -182,7 +184,7 @@ th{position:sticky;top:0;background:var(--card);color:var(--mute)}
 <canvas id="bg" aria-hidden="true"></canvas>
 <header>
   <button id="burger" class="icon ghost" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
-  <div id="logo"><div id="mark"><img src="city.png" alt="" onerror="this.parentNode.textContent='CT'"></div>CITYTECH</div>
+  <div id="logo"><div id="mark"><img src="logo.png" alt="" onerror="this.parentNode.textContent='CT'"></div>CITYTECH</div>
   <button id="theme" class="icon ghost"></button>
 </header>
 <div id="shade" hidden></div>
