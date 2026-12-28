@@ -219,7 +219,6 @@ th{position:sticky;top:0;background:var(--card);color:var(--mute)}
     <div class="row">
       <input id="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ابحث عن سورة" style="max-width:280px">
       <button id="all"><i class="fa-solid fa-download"></i> المصحف كامل</button>
-      <button id="list" class="ghost"><i class="fa-solid fa-link"></i> ملف الروابط</button>
       <button id="stop" class="red" hidden><i class="fa-solid fa-stop"></i> إيقاف</button>
     </div>
     <p id="msg" role="status"></p>
@@ -366,11 +365,6 @@ $('search').oninput = () => {
   }
   list();
 };
-$('list').onclick = () => {
-  const m = mushaf(); if (!m) return;
-  const a = el('a', { href: URL.createObjectURL(new Blob([NAMES.map((n, k) => fileUrl(m, k + 1)).join('\n')])), download: m.name + '.txt' });
-  a.click();
-};
 $('all').onclick = async () => {
   const m = mushaf(); if (!m) return;
   if (!window.showDirectoryPicker) { $('msg').textContent = 'المتصفح لا يدعم الحفظ في فولدر. استخدم Chrome على الكمبيوتر أو برنامج التنزيل.'; return; }
@@ -390,7 +384,7 @@ $('all').onclick = async () => {
     }
     $('msg').textContent = stop ? 'تم الإيقاف. اضغط تنزيل واختر نفس المكان للاستكمال.' : 'اكتمل تنزيل المصحف، الحمد لله';
   } catch {
-    $('msg').textContent = 'تعذر التنزيل المباشر من سيرفر الصوت. استخدم برنامج التنزيل أو ملف الروابط.';
+    $('msg').textContent = 'تعذر التنزيل المباشر من سيرفر الصوت. استخدم برنامج التنزيل.';
   }
   $('stop').hidden = true; $('all').disabled = false;
 };
@@ -428,6 +422,13 @@ function form(fields, label, done) {
 }
 const sheikhPicker = () => el('div', { className: 'row' }, ...data.sheikhs.map((x, i) => el('button', { className: i === edit ? '' : 'ghost', onclick: () => { edit = i; panel(); } }, x.name)));
 const exportBox = () => box('بعد التعديل', el('p', { className: 'muted' }, 'التعديلات محفوظة على هذا الجهاز فقط. نزّل النسخة الجديدة وارفعها حتى تظهر لكل الزوار.'), el('button', { onclick: exportSite }, 'تنزيل نسخة الموقع بالتعديلات'));
+// Links file for one mushaf (admin only)
+function exportLinks(sheikhName, m) {
+  const json = { sheikh: sheikhName, mushaf: m.name, surahs: NAMES.map((name, k) => ({ number: k + 1, name, url: fileUrl(m, k + 1) })) };
+  const href = URL.createObjectURL(new Blob([JSON.stringify(json, null, 2)], { type: 'application/json' }));
+  saveAs(href, sheikhName + ' - ' + m.name + '.json');
+  setTimeout(() => URL.revokeObjectURL(href), 60000);
+}
 function panel() {
   edit = Math.min(edit, Math.max(0, data.sheikhs.length - 1));
   const s = data.sheikhs[edit];
@@ -458,6 +459,7 @@ function panel() {
     el('div', { className: 'cards' }, ...s.mushafs.map((m, j) => {
       const f = form([['اسم المصحف', m.name], ['الرابط', m.url]], 'حفظ', ([n, u]) => setMushaf(j, n, u));
       f.lastChild.append(' ', el('button', { className: 'red', onclick: () => { if (confirm('حذف ' + m.name + '؟')) { s.mushafs.splice(j, 1); save(); } } }, 'حذف'));
+      f.lastChild.append(' ', el('button', { className: 'ghost', onclick: () => exportLinks(s.name, m) }, 'ملف JSON'));
       return el('div', { className: 'box' }, f);
     })),
     exportBox());
