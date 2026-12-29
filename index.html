@@ -3,7 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مكتبة المصاحف الصوتية</title>
+<title>مكتبة المصاحف الصوتية | تلاوات الشيخ محمد جبريل</title>
+<meta name="description" content="استمع وحمّل القرآن الكريم بصوت الشيخ محمد جبريل: المصاحف العامة ومصاحف التراويح والقيام من 1997 حتى 2025، استماع مباشر وتنزيل MP3 مجانا.">
+<meta name="keywords" content="القرآن الكريم, محمد جبريل, مصاحف صوتية, تراويح وقيام, تحميل القرآن mp3, تلاوات">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0c4433">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="مكتبة المصاحف الصوتية">
+<meta property="og:title" content="مكتبة المصاحف الصوتية | تلاوات الشيخ محمد جبريل">
+<meta property="og:description" content="استمع وحمّل القرآن الكريم بصوت الشيخ محمد جبريل: المصاحف العامة ومصاحف التراويح والقيام من 1997 حتى 2025، استماع مباشر وتنزيل MP3 مجانا.">
+<meta property="og:image" content="https://quran-library-rho.vercel.app/logo.png">
+<meta property="og:url" content="https://quran-library-rho.vercel.app/">
+<link rel="canonical" href="https://quran-library-rho.vercel.app/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://quran-library-rho.vercel.app/","name":"مكتبة المصاحف الصوتية","inLanguage":"ar","description":"استمع وحمّل القرآن الكريم بصوت الشيخ محمد جبريل: المصاحف العامة ومصاحف التراويح والقيام من 1997 حتى 2025، استماع مباشر وتنزيل MP3 مجانا.","about":{"@type":"Person","name":"محمد جبريل"}}</script>
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
@@ -189,6 +203,29 @@ header .ghost{color:#f2d58c!important;border-color:#d9ad4a88!important;backgroun
 #drawer{top:88px}
 #toast{top:92px}
 @media(max-width:400px){.brand b{font-size:1.2rem}.brand small{display:none}#mark{width:46px;height:46px}}
+/* chooser, taraweeh and about */
+body{background-image:radial-gradient(#d9ad4a1f 1.2px,transparent 1.6px);background-size:28px 28px}
+.chooser{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;width:min(640px,100%);margin:0 auto;background:var(--card);border:1px solid #d9ad4a;border-radius:26px;padding:16px;box-shadow:0 16px 40px #0c443333;color:var(--text);text-align:right}
+.chooser label{display:grid;gap:6px;font-weight:800;font-size:.9rem}
+.chooser select{font:inherit;width:100%;padding:10px 14px;border-radius:40px;border:1px solid #d9ad4a;background:var(--bg);color:var(--text);cursor:pointer}
+.chooser select:disabled{opacity:.5;cursor:not-allowed}
+.hero .chooser{margin-top:6px}
+.arch.year{display:block;text-align:center;text-decoration:none;min-height:150px}
+.arch.year b{font-size:1.7rem}
+.arch.year small{color:var(--mute)}
+.arch.year:hover{transform:translateY(-6px);border-color:var(--gold)}
+.arches{margin-top:6px}
+.surah{transition:transform .2s,border-color .2s}
+.surah:hover{transform:translateY(-3px);border-color:#d9ad4a88}
+.stats{flex-wrap:nowrap}
+.stats div,.stats div:nth-child(n){width:auto;flex:1;min-width:80px}
+.about{width:min(880px,92vw);margin:34px auto 0;background:var(--card);border-radius:26px;padding:26px 22px;text-align:center;box-shadow:0 10px 30px #0001;border-top:3px solid var(--gold)}
+.about h2{margin:0 0 8px}
+.about h3{margin:20px 0 10px;color:var(--gold)}
+.about p{color:var(--mute)}
+.years{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.years a{color:var(--text);text-decoration:none;border:1px solid #d9ad4a88;border-radius:40px;padding:6px 14px;font-size:.9rem}
+.years a:hover{background:var(--teal);color:#fff}
 </style>
 </head>
 <body>
@@ -201,13 +238,14 @@ header .ghost{color:#f2d58c!important;border-color:#d9ad4a88!important;backgroun
 <div id="shade" hidden></div>
 <nav id="drawer">
   <a href="#home" data-page="home"><i class="fa-solid fa-house"></i>الرئيسية</a>
-  <a href="#mushafs" data-page="mushafs"><i class="fa-solid fa-book-quran"></i>المصاحف</a>
+  <a href="#mushafs" data-page="mushafs"><i class="fa-solid fa-book-quran"></i>المصاحف العامة</a>
+  <a href="#taraweeh" data-page="taraweeh"><i class="fa-solid fa-moon"></i>التراويح والقيام</a>
 </nav>
 <div class="page" id="p-home">
 <section class="hero" id="hero">
   <h1>مكتبة المصاحف الصوتية</h1>
   <p>استمع ونزّل القرآن الكريم بسهولة</p>
-  <a class="btn" href="#mushafs"><i class="fa-solid fa-book-open"></i> تصفح المصاحف</a>
+  <div class="chooser"></div>
   <div class="stats"><div><b id="ns"></b>شيوخ</div><div><b id="nm"></b>مصاحف</div><div><b>114</b>سورة</div></div>
 </section>
 <section class="features">
@@ -215,16 +253,30 @@ header .ghost{color:#f2d58c!important;border-color:#d9ad4a88!important;backgroun
   <div><i class="fa-solid fa-download"></i><h3>تنزيل سهل</h3><p>نزّل سورة واحدة أو المصحف كاملا.</p></div>
   <div><i class="fa-solid fa-layer-group"></i><h3>أكثر من مصحف</h3><p>تنقّل بين المصاحف من شريط واحد.</p></div>
 </section>
+<section class="about">
+  <h2>تلاوات الشيخ محمد جبريل</h2>
+  <p>مكتبة المصاحف الصوتية تجمع تلاوات القرآن الكريم بصوت الشيخ محمد جبريل في مكان واحد، للاستماع المباشر أو التنزيل بصيغة MP3.</p>
+  <h3>مصاحف التراويح والقيام</h3>
+  <div class="years"><a href="#t-1997">تراويح وقيام 1997</a><a href="#t-1999">تراويح وقيام 1999</a><a href="#t-2000">تراويح وقيام 2000</a><a href="#t-2001">تراويح وقيام 2001</a><a href="#t-2002">تراويح وقيام 2002</a><a href="#t-2003">تراويح وقيام 2003</a><a href="#t-2004">تراويح وقيام 2004</a><a href="#t-2005">تراويح وقيام 2005</a><a href="#t-2006">تراويح وقيام 2006</a><a href="#t-2007">تراويح وقيام 2007</a><a href="#t-2008">تراويح وقيام 2008</a><a href="#t-2009">تراويح وقيام 2009</a><a href="#t-2010">تراويح وقيام 2010</a><a href="#t-2011">تراويح وقيام 2011</a><a href="#t-2012">تراويح وقيام 2012</a><a href="#t-2013">تراويح وقيام 2013</a><a href="#t-2015">تراويح وقيام 2015</a><a href="#t-2019">تراويح وقيام 2019</a><a href="#t-2025">تراويح وقيام 2025</a></div>
+  <h3>المصاحف العامة</h3>
+  <p>التراويح بالقصر، التراويح بالتوسط، مصحف شعبة عن عاصم، مصحف المراجعة، مصحف القصر 1989، مصحف المتوسط 1998.</p>
+</section>
 </div>
 <main>
   <div class="page" id="p-mushafs" hidden>
-    <h2>المصاحف</h2>
+    <div class="chooser"></div>
+    <h2>المصاحف العامة</h2>
     <div class="row tabs" id="sheikhs"></div>
     <div class="arches" id="mushafs"></div>
   </div>
+  <div class="page" id="p-taraweeh" hidden>
+    <div class="chooser"></div>
+    <h2>التراويح والقيام</h2>
+    <div class="arches" id="years"></div>
+  </div>
   <div class="page" id="p-admin" hidden></div>
   <div class="page" id="p-surahs" hidden>
-    <a class="btn ghost" href="#mushafs"><i class="fa-solid fa-arrow-right"></i> المصاحف</a>
+    <a class="btn ghost" id="back" href="#mushafs"><i class="fa-solid fa-arrow-right"></i> رجوع</a>
     <nav class="chips" id="chips" aria-label="المصاحف الأخرى"></nav>
     <h2 id="title"></h2>
     <div class="row">
@@ -269,7 +321,7 @@ const HASH = 'a96b06d9951afb88eccdc1d8fb6758ed894fb980b5c8773fc1b23fc01022c2a3';
 const STATS_URL = 'https://zysopvdfyxazltxyjbio.supabase.co';
 const STATS_KEY = 'sb_publishable_OdhtkCOODfN_o-yddm7B7g_Ic383srg';
 // روابط الصوت التي ينزل منها الملف مباشرة عن طريق vercel.json
-const PROXIES = { 'https://media.radiojebril.net/sounds/high/holy_quran/': '/dl/' };
+const PROXIES = { 'https://media.radiojebril.net/sounds/high/holy_quran/': '/dl/', 'https://media.radiojebril.net/sounds/high/taraweeh/': '/dl-t/' };
 const SECRET_WORD = 'adminmohamed';
 const $ = id => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
@@ -277,7 +329,12 @@ let data = JSON.parse($('seed').textContent);
 try { const s = JSON.parse(localStorage.getItem('quran-data')); if (s && s.v > data.v) data = s; } catch {}
 let sh = 0, mu = 0, edit = 0, stop = false;
 const sheikh = () => data.sheikhs[sh];
-const mushaf = () => sheikh() && sheikh().mushafs[mu];
+const YEARS = [1997, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2015, 2019, 2025];
+const TARAWEEH = YEARS.map(year => ({ year, name: 'تراويح وقيام ' + year, sheikh: 'الشيخ محمد جبريل', url: 'https://media.radiojebril.net/sounds/high/taraweeh/' + year + '/' }));
+const ALL = Array.from({ length: 114 }, (_, k) => k + 1);
+let mode = 'g', ti = 0;
+const mushaf = () => mode === 't' ? TARAWEEH[ti] : sheikh() && sheikh().mushafs[mu];
+const siblings = () => mode === 't' ? TARAWEEH : sheikh() ? sheikh().mushafs : [];
 const fileUrl = (m, i) => m.url + String(i).padStart(3, '0') + '.mp3';
 const fileName = i => String(i).padStart(3, '0') + ' - سورة ' + NAMES[i - 1] + '.mp3';
 
@@ -288,17 +345,20 @@ function render() {
     return b;
   }));
   $('mushafs').replaceChildren(...(sheikh() ? sheikh().mushafs : []).map((m, i) =>
-    el('button', { className: 'arch' + (i === mu ? ' on' : ''), onclick: e => { const card = e.currentTarget; card.classList.add('go'); setTimeout(() => { card.classList.remove('go'); mu = i; render(); location.hash = 'surahs'; }, 320); } }, el('span', { className: 'fa-solid fa-book-quran' }), el('b', {}, m.name))));
+    el('button', { className: 'arch' + (i === mu ? ' on' : ''), onclick: e => { const card = e.currentTarget; card.classList.add('go'); setTimeout(() => { card.classList.remove('go'); mode = 'g'; mu = i; $('search').value = ''; render(); location.hash = 'surahs'; }, 320); } }, el('span', { className: 'fa-solid fa-book-quran' }), el('b', {}, m.name))));
   $('title').textContent = mushaf() ? mushaf().name : 'لا يوجد مصاحف لهذا الشيخ بعد';
-  $('chips').replaceChildren(...(sheikh() ? sheikh().mushafs : []).map((m, i) =>
-    el('button', { className: i === mu ? '' : 'ghost', onclick: () => { if (i !== mu) { mu = i; $('search').value = ''; render(); } } }, m.name)));
+  $('chips').replaceChildren(...siblings().map((m, i) =>
+    el('button', { className: m === mushaf() ? '' : 'ghost', onclick: () => { $('search').value = ''; if (mode === 't') location.hash = 't-' + m.year; else { mu = i; render(); } } }, mode === 't' ? String(m.year) : m.name)));
+  $('back').href = mode === 't' ? '#taraweeh' : '#mushafs';
+  $('years').replaceChildren(...TARAWEEH.map(m => el('a', { className: 'arch year', href: '#t-' + m.year }, el('span', { className: 'fa-solid fa-moon' }), el('b', {}, String(m.year)), el('small', {}, avail[m.year] ? avail[m.year].length + ' سورة' : 'تراويح وقيام'))));
+  choosers();
   $('ns').textContent = data.sheikhs.length;
-  $('nm').textContent = data.sheikhs.reduce((n, x) => n + x.mushafs.length, 0);
+  $('nm').textContent = data.sheikhs.reduce((n, x) => n + x.mushafs.length, TARAWEEH.length);
   list();
 }
 function list() {
   const m = mushaf(), q = $('search').value.trim();
-  $('surahs').replaceChildren(...(m ? NAMES : []).map((n, k) => [n, k + 1]).filter(([n]) => n.includes(q)).map(([n, i]) => {
+  $('surahs').replaceChildren(...(m ? numsOf(m) : []).map(i => [NAMES[i - 1], i]).filter(([n]) => n.includes(q)).map(([n, i]) => {
     const card = el('div', { className: 'surah' }, el('span', { className: 'num' }, String(i)), el('b', {}, n),
       el('button', { className: 'icon', ariaLabel: 'استماع ' + n, onclick: () => play(m, i) }, el('i', { className: 'fa-solid fa-play' })),
       el('button', { className: 'icon ghost', ariaLabel: 'تنزيل ' + n, onclick: () => download(m, i) }, el('i', { className: 'fa-solid fa-download' })));
@@ -306,7 +366,89 @@ function list() {
     card.style.animationDelay = Math.min(i, 24) * 30 + 'ms';
     return card;
   }));
+  status();
   mark();
+}
+
+// Two linked lists: the section first, then the mushaf inside it
+function choosers() {
+  for (const box of document.querySelectorAll('.chooser')) {
+    const kind = el('select', { ariaLabel: 'القسم' }, el('option', { value: '' }, 'اختر القسم'), el('option', { value: 't' }, 'التراويح والقيام'), el('option', { value: 'g' }, 'المصاحف العامة'));
+    const item = el('select', { ariaLabel: 'المصحف', disabled: true }, el('option', { value: '' }, 'اختر المصحف'));
+    kind.onchange = () => {
+      const rows = kind.value === 't' ? TARAWEEH.map(m => [m.year, m.name]) : kind.value === 'g' && sheikh() ? sheikh().mushafs.map((m, i) => [i, m.name]) : [];
+      item.replaceChildren(el('option', { value: '' }, kind.value === 't' ? 'اختر السنة' : 'اختر المصحف'), ...rows.map(([v, n]) => el('option', { value: v }, n)));
+      item.disabled = !rows.length;
+    };
+    item.onchange = () => {
+      if (!item.value) return;
+      $('search').value = '';
+      let hash = 't-' + item.value;
+      if (kind.value === 'g') { mode = 'g'; mu = +item.value; hash = 'surahs'; render(); }
+      if (location.hash === '#' + hash) route(); else location.hash = hash;
+    };
+    box.replaceChildren(el('label', {}, el('span', {}, '١. القسم'), kind), el('label', {}, el('span', {}, '٢. المصحف'), item));
+  }
+}
+
+// ---------- Finding which surahs exist in a taraweeh year ----------
+const readJson = k => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } };
+const avail = { ...readJson('quran-avail'), ...(JSON.parse($('seed').textContent).avail || {}) };
+const partial = {}, scans = {};
+const numsOf = m => m.year ? avail[m.year] || partial[m.year] || [] : ALL;
+let proxyCheck;
+// The first known taraweeh file tells whether vercel.json is in place
+const hasProxy = () => proxyCheck || (proxyCheck = viaProxy(TARAWEEH[0], 37));
+async function exists(m, i) {
+  if (await hasProxy()) {
+    try {
+      const r = await fetch(proxyUrl(m, i), { method: 'HEAD' });
+      return r.ok ? true : r.status === 404 || r.status === 410 ? false : null;
+    } catch { return null; }
+  }
+  return new Promise(done => {
+    const a = new Audio();
+    const end = v => { clearTimeout(timer); a.onloadedmetadata = a.onerror = null; a.removeAttribute('src'); a.load(); done(v); };
+    const timer = setTimeout(() => end(null), 15000);
+    a.preload = 'metadata';
+    a.onloadedmetadata = () => end(true);
+    a.onerror = () => end(false);
+    a.src = fileUrl(m, i);
+  });
+}
+function scan(m) {
+  if (!m.year || avail[m.year]) return Promise.resolve();
+  return scans[m.year] || (scans[m.year] = (async () => {
+    const found = new Set();
+    let next = 1, done = 0, unsure = 0;
+    const show = () => { if (mushaf() === m) list(); };
+    partial[m.year] = [];
+    await Promise.all(Array.from({ length: 6 }, async () => {
+      while (next <= 114) {
+        const i = next++, ok = await exists(m, i);
+        done++;
+        if (ok) { found.add(i); partial[m.year] = [...found].sort((a, b) => a - b); }
+        if (ok === null) unsure++;
+        m.done = done;
+        if (done % 6 === 0) show();
+      }
+    }));
+    // Keep the result only when every answer was clear
+    if (found.size && !unsure) {
+      avail[m.year] = partial[m.year];
+      store('quran-avail', JSON.stringify(avail));
+    }
+    m.done = 0;
+    delete scans[m.year];
+    show();
+  })());
+}
+function status() {
+  const m = mushaf();
+  if (!m || !m.year) { if (!$('all').disabled) $('msg').textContent = ''; return; }
+  if ($('all').disabled) return;
+  const n = numsOf(m).length;
+  $('msg').textContent = scans[m.year] ? 'جاري البحث عن السور المتاحة... (' + (m.done || 0) + ' من 114)' : n ? n + ' سورة متاحة' : 'تعذر الوصول إلى السور. تأكد من الإنترنت ثم أعد فتح المصحف.';
 }
 
 // Player
@@ -331,7 +473,7 @@ function play(m, i) {
   audio.play().catch(() => {});
   mark();
 }
-const step = d => { if (!playing) return; const [m, i] = playing; if (i + d >= 1 && i + d <= 114) play(m, i + d); };
+const step = d => { if (!playing) return; const [m, i] = playing, nums = numsOf(m), n = nums[nums.indexOf(i) + d]; if (n) play(m, n); };
 $('prev').onclick = () => step(-1);
 $('next').onclick = () => step(1);
 $('pp').onclick = () => audio.paused ? audio.play().catch(() => {}) : audio.pause();
@@ -357,14 +499,19 @@ addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
 function route() {
   let page = location.hash.slice(1);
   let sub = '';
+  const year = /^t-(\d{4})$/.exec(page);
+  if (year && YEARS.includes(+year[1])) { mode = 't'; ti = YEARS.indexOf(+year[1]); page = 'surahs'; render(); scan(mushaf()); list(); }
+  else if (page === 'surahs' && mode === 't') { mode = 'g'; render(); }
   if (/^admin(-sheikhs|-links)?$/.test(page)) { sub = page; page = 'admin'; }
-  if (!['mushafs', 'surahs', 'admin'].includes(page)) page = 'home';
+  if (!['mushafs', 'taraweeh', 'surahs', 'admin'].includes(page)) page = 'home';
   if (page === 'admin' && !password) page = 'home';
   if (page === 'surahs' && !mushaf()) page = 'mushafs';
   for (const n of document.querySelectorAll('.page')) n.hidden = n.id !== 'p-' + page;
-  for (const a of document.querySelectorAll('[data-page]')) a.classList.toggle('on', a.dataset.page === page || (page === 'surahs' && a.dataset.page === 'mushafs'));
+  for (const a of document.querySelectorAll('[data-page]')) a.classList.toggle('on', a.dataset.page === page || (page === 'surahs' && a.dataset.page === (mode === 't' ? 'taraweeh' : 'mushafs')));
   for (const n of document.querySelectorAll('.sub')) n.hidden = n.id !== 'a-' + sub;
   for (const a of document.querySelectorAll('.anav a')) a.classList.toggle('on', a.hash === '#' + sub);
+  const site = 'مكتبة المصاحف الصوتية';
+  document.title = page === 'surahs' && mushaf() ? mushaf().name + ' | ' + site : site + ' | تلاوات الشيخ محمد جبريل';
   menu(false);
   scrollTo(0, 0);
 }
@@ -382,12 +529,16 @@ $('all').onclick = async () => {
   let dir;
   try { dir = await (await showDirectoryPicker({ mode: 'readwrite' })).getDirectoryHandle(m.name, { create: true }); } catch { return; }
   stop = false; $('stop').hidden = false; $('all').disabled = true;
+  $('msg').textContent = 'جاري تجهيز قائمة السور...';
+  await scan(m);
+  const nums = numsOf(m);
   track('dl_mushaf', m);
-  const proxied = await viaProxy(m, 1);
-  let i = 1;
+  const proxied = nums.length ? await viaProxy(m, nums[0]) : false;
   try {
-    for (; i <= 114 && !stop; i++) {
-      $('msg').textContent = 'جاري تنزيل سورة ' + NAMES[i - 1] + ' (' + i + ' من 114)';
+    if (!nums.length) throw 0;
+    for (const i of nums) {
+      if (stop) break;
+      $('msg').textContent = 'جاري تنزيل سورة ' + NAMES[i - 1] + ' (' + (nums.indexOf(i) + 1) + ' من ' + nums.length + ')';
       try { if ((await (await dir.getFileHandle(fileName(i))).getFile()).size) continue; } catch {}
       const r = await fetch(proxied ? proxyUrl(m, i) : fileUrl(m, i));
       if (!r.ok) throw 0;
@@ -434,8 +585,9 @@ function form(fields, label, done) {
 const sheikhPicker = () => el('div', { className: 'row' }, ...data.sheikhs.map((x, i) => el('button', { className: i === edit ? '' : 'ghost', onclick: () => { edit = i; panel(); } }, x.name)));
 const exportBox = () => box('بعد التعديل', el('p', { className: 'muted' }, 'التعديلات محفوظة على هذا الجهاز فقط. نزّل النسخة الجديدة وارفعها حتى تظهر لكل الزوار.'), el('button', { onclick: exportSite }, 'تنزيل نسخة الموقع بالتعديلات'));
 // Links file for one mushaf (admin only)
-function exportLinks(sheikhName, m) {
-  const json = { sheikh: sheikhName, mushaf: m.name, surahs: NAMES.map((name, k) => ({ number: k + 1, name, url: fileUrl(m, k + 1) })) };
+async function exportLinks(sheikhName, m) {
+  if (m.year) { toast('جاري فحص السور...', true); await scan(m); toast('تم'); }
+  const json = { sheikh: sheikhName, mushaf: m.name, surahs: numsOf(m).map(i => ({ number: i, name: NAMES[i - 1], url: fileUrl(m, i) })) };
   const href = URL.createObjectURL(new Blob([JSON.stringify(json, null, 2)], { type: 'application/json' }));
   saveAs(href, sheikhName + ' - ' + m.name + '.json');
   setTimeout(() => URL.revokeObjectURL(href), 60000);
@@ -459,6 +611,17 @@ function panel() {
     exportBox());
 
   // Links page
+  const scanAll = async e => {
+    const b = e.currentTarget; b.disabled = true;
+    for (const [k, m] of TARAWEEH.entries()) { toast('فحص ' + m.name + ' (' + (k + 1) + ' من ' + TARAWEEH.length + ')', true); await scan(m); }
+    const left = TARAWEEH.filter(m => !avail[m.year]).map(m => m.year);
+    toast(left.length ? 'لم يكتمل فحص: ' + left.join('، ') : 'اكتمل الفحص. نزّل نسخة الموقع وارفعها.');
+    render(); panel();
+  };
+  const taraweehBox = () => box('مصاحف التراويح والقيام',
+    el('p', { className: 'muted' }, 'تم فحص ' + TARAWEEH.filter(m => avail[m.year]).length + ' من ' + TARAWEEH.length + '. افحصها مرة واحدة ثم نزّل نسخة الموقع حتى تظهر السور للزوار فورا.'),
+    el('button', { onclick: scanAll }, 'فحص كل المصاحف'),
+    el('div', { className: 'row', style: 'margin-top:12px' }, ...TARAWEEH.map(m => el('button', { className: 'ghost', onclick: () => exportLinks(m.sheikh, m) }, 'JSON ' + m.year))));
   if (!s) { $('a-admin-links').replaceChildren(el('div', { className: 'box' }, 'أضف شيخا أولا من صفحة الشيوخ.')); return; }
   const setMushaf = (j, n, u) => {
     if (!n || !clean(u)) { alert('اكتب اسم المصحف ورابطا يبدأ بـ https'); return; }
@@ -473,11 +636,12 @@ function panel() {
       f.lastChild.append(' ', el('button', { className: 'ghost', onclick: () => exportLinks(s.name, m) }, 'ملف JSON'));
       return el('div', { className: 'box' }, f);
     })),
+    taraweehBox(),
     exportBox());
 }
 function exportSite() {
   const copy = pristine.cloneNode(true);
-  copy.querySelector('#seed').textContent = JSON.stringify(data).replace(/</g, '\\u003c');
+  copy.querySelector('#seed').textContent = JSON.stringify({ ...data, avail }).replace(/</g, '\\u003c');
   el('a', { href: URL.createObjectURL(new Blob(['<!doctype html>\n' + copy.outerHTML], { type: 'text/html' })), download: 'index.html' }).click();
 }
 // ---------- Messages ----------
@@ -547,7 +711,7 @@ const localEvents = () => { try { return JSON.parse(store('quran-events')) || []
 const api = (path, body, extra = {}) => fetch(STATS_URL.replace(/\/$/, '') + '/rest/v1/' + path, { method: 'POST', keepalive: true, headers: { apikey: STATS_KEY, 'Content-Type': 'application/json', ...extra }, body: JSON.stringify(body) });
 function track(type, m, i) {
   const owner = m && data.sheikhs.find(s => s.mushafs.includes(m));
-  const e = { visitor, device, type, sheikh: owner ? owner.name : null, mushaf: m ? m.name : null, surah: i || null };
+  const e = { visitor, device, type, sheikh: owner ? owner.name : (m && m.sheikh) || null, mushaf: m ? m.name : null, surah: i || null };
   if (online()) api('events', e, { Prefer: 'return=minimal' }).catch(() => {});
   else store('quran-events', JSON.stringify([...localEvents(), { ...e, at: new Date().toISOString() }].slice(-2000)));
 }
