@@ -3,21 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مكتبة المصاحف الصوتية | تلاوات الشيخ محمد جبريل</title>
-<meta name="description" content="استمع وحمّل القرآن الكريم بصوت الشيخ محمد جبريل: المصاحف العامة ومصاحف التراويح والقيام من 1997 حتى 2025، استماع مباشر وتنزيل MP3 مجانا.">
+<title>القرآن الكريم بصوت الشيخ محمد جبريل mp3 | استماع وتحميل</title>
+<meta name="description" content="استمع وحمّل القرآن الكريم كاملا بصوت الشيخ محمد جبريل بصيغة MP3: المصاحف المرتلة ومصاحف التراويح والقيام من 1997 إلى 2025، سورة سورة وبدون تسجيل.">
 <meta name="keywords" content="القرآن الكريم, محمد جبريل, مصاحف صوتية, تراويح وقيام, تحميل القرآن mp3, تلاوات">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0c4433">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:site_name" content="مكتبة المصاحف الصوتية">
-<meta property="og:title" content="مكتبة المصاحف الصوتية | تلاوات الشيخ محمد جبريل">
-<meta property="og:description" content="استمع وحمّل القرآن الكريم بصوت الشيخ محمد جبريل: المصاحف العامة ومصاحف التراويح والقيام من 1997 حتى 2025، استماع مباشر وتنزيل MP3 مجانا.">
+<meta property="og:title" content="القرآن الكريم بصوت الشيخ محمد جبريل mp3 | استماع وتحميل">
+<meta property="og:description" content="استمع وحمّل القرآن الكريم كاملا بصوت الشيخ محمد جبريل بصيغة MP3: المصاحف المرتلة ومصاحف التراويح والقيام من 1997 إلى 2025، سورة سورة وبدون تسجيل.">
 <meta property="og:image" content="https://quran-library-rho.vercel.app/logo.png">
 <meta property="og:url" content="https://quran-library-rho.vercel.app/">
 <link rel="canonical" href="https://quran-library-rho.vercel.app/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://quran-library-rho.vercel.app/","name":"مكتبة المصاحف الصوتية","inLanguage":"ar","description":"استمع وحمّل القرآن الكريم بصوت الشيخ محمد جبريل: المصاحف العامة ومصاحف التراويح والقيام من 1997 حتى 2025، استماع مباشر وتنزيل MP3 مجانا.","about":{"@type":"Person","name":"محمد جبريل"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","url":"https://quran-library-rho.vercel.app/","name":"مكتبة المصاحف الصوتية","inLanguage":"ar","description":"استمع وحمّل القرآن الكريم بصوت الشيخ محمد جبريل: المصاحف المرتلة ومصاحف التراويح والقيام من 1997 حتى 2025، استماع مباشر وتنزيل MP3 مجانا.","about":{"@type":"Person","name":"محمد جبريل"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "url": "https://quran-library-rho.vercel.app/", "name": "القرآن الكريم بصوت الشيخ محمد جبريل mp3 | استماع وتحميل", "description": "استمع وحمّل القرآن الكريم كاملا بصوت الشيخ محمد جبريل بصيغة MP3: المصاحف المرتلة ومصاحف التراويح والقيام من 1997 إلى 2025، سورة سورة وبدون تسجيل.", "inLanguage": "ar", "about": {"@type": "Person", "name": "محمد جبريل"}}</script>
+<link rel="preconnect" href="https://media.radiojebril.net">
 <link rel="icon" type="image/png" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
@@ -226,6 +228,51 @@ body{background-image:radial-gradient(#d9ad4a1f 1.2px,transparent 1.6px);backgro
 .years{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .years a{color:var(--text);text-decoration:none;border:1px solid #d9ad4a88;border-radius:40px;padding:6px 14px;font-size:.9rem}
 .years a:hover{background:var(--teal);color:#fff}
+/* readers, moving strip and animated lists */
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:8px;position:relative;z-index:1}
+.hero .btn.alt{background:transparent;color:#fff;border:1px solid #e7c36c}
+.block{width:min(980px,92vw);margin:44px auto 0;text-align:center}
+.block.wide{width:100%}
+.block h2{margin:0 0 16px}
+.readers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,240px));gap:18px;justify-content:center}
+.reader{background:var(--card);color:var(--text);border:1px solid #d9ad4a66;border-radius:120px 120px 22px 22px;padding:22px 14px;display:grid;justify-items:center;gap:4px;box-shadow:0 10px 30px #0c443320;animation:rise .6s backwards}
+.reader .face{width:92px;height:92px;border-radius:50%;background:linear-gradient(150deg,#0c4433,#1a7a68);color:#f2d58c;display:grid;place-items:center;font-size:2.2rem;border:3px solid var(--gold);overflow:hidden}
+.reader img{width:100%;height:100%;object-fit:cover}
+.reader small,.slidecard small{color:var(--mute)}
+.marquee{overflow:hidden;direction:ltr;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content;animation:run linear infinite;padding:8px 0}
+.marquee:hover .track,.marquee:focus-within .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+.slidecard{direction:rtl;width:210px;margin-right:16px;background:var(--card);color:var(--text);border:1px solid #d9ad4a55;border-radius:22px;display:grid;justify-items:center;gap:4px;padding:18px 10px}
+.slidecard i{font-size:1.5rem;color:var(--gold)}
+@media(prefers-reduced-motion:reduce){.marquee{overflow-x:auto}}
+.chooser{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;position:relative;z-index:4;margin-bottom:16px}
+.picker{position:relative;width:min(300px,100%)}
+.picker.open{z-index:6}
+.phead2{width:100%;display:flex;justify-content:space-between;align-items:center;background:var(--card);color:var(--text);border:2px solid var(--gold)}
+.phead2:disabled{opacity:.5;cursor:default}
+.phead2 i{transition:transform .3s;color:var(--gold)}
+.picker.open .phead2 i{transform:rotate(180deg)}
+.menu{position:absolute;top:calc(100% + 8px);right:0;left:0;max-height:300px;overflow:auto;background:var(--card);border:1px solid var(--gold);border-radius:22px;padding:8px;box-shadow:0 18px 40px #0004;opacity:0;visibility:hidden;transform:translateY(-12px) scale(.94);transform-origin:top;transition:.25s}
+.picker.open .menu{opacity:1;visibility:visible;transform:none}
+.menu button{display:block;width:100%;background:none;color:var(--text);text-align:right}
+.menu button:hover,.menu button.picked{background:var(--teal);color:#fff}
+.picker.open .menu button{animation:slide .35s backwards}
+#loop.active{box-shadow:0 0 0 4px #d9ad4a55,0 0 18px var(--gold)}
+.track .reader{direction:rtl;width:210px;margin-right:18px;animation:none}
+#p-readers h2{margin-bottom:20px}
+.track.back{animation-direction:reverse}
+.slidecard{transition:transform .3s,box-shadow .3s}
+.slidecard:hover{transform:translateY(-8px);box-shadow:0 0 26px #d9ad4a88}
+.daily{display:grid;justify-items:center;gap:6px;padding:24px;border-radius:26px;background:var(--card);border:1px solid #d9ad4a88;box-shadow:0 12px 34px #0c443322}
+.daily small{color:var(--gold);font-weight:800}
+.daily b{font:700 2rem Amiri,serif}
+.daily span{color:var(--mute)}
+.khatma{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.khatma .bar{flex:1 1 220px;height:12px;border-radius:12px;background:#8883;overflow:hidden}
+.khatma .bar i{display:block;height:100%;width:0;border-radius:12px;background:linear-gradient(90deg,var(--gold),var(--teal));transition:width .5s}
+.khatma button{font-size:.8rem;padding:2px 14px}
+.surah .tick:not(.ghost){background:var(--gold);color:#14213d}
 </style>
 </head>
 <body>
@@ -238,36 +285,36 @@ body{background-image:radial-gradient(#d9ad4a1f 1.2px,transparent 1.6px);backgro
 <div id="shade" hidden></div>
 <nav id="drawer">
   <a href="#home" data-page="home"><i class="fa-solid fa-house"></i>الرئيسية</a>
-  <a href="#mushafs" data-page="mushafs"><i class="fa-solid fa-book-quran"></i>المصاحف العامة</a>
+  <a href="#mushafs" data-page="mushafs"><i class="fa-solid fa-book-quran"></i>المصاحف المرتلة</a>
+  <a href="#readers" data-page="readers"><i class="fa-solid fa-users"></i>الشيوخ</a>
   <a href="#taraweeh" data-page="taraweeh"><i class="fa-solid fa-moon"></i>التراويح والقيام</a>
 </nav>
 <div class="page" id="p-home">
 <section class="hero" id="hero">
   <h1>مكتبة المصاحف الصوتية</h1>
   <p>استمع ونزّل القرآن الكريم بسهولة</p>
-  <div class="chooser"></div>
+  <div class="cta"><a class="btn" href="#mushafs"><i class="fa-solid fa-book-quran"></i> المصاحف المرتلة</a><a class="btn alt" href="#taraweeh"><i class="fa-solid fa-moon"></i> التراويح والقيام</a></div>
   <div class="stats"><div><b id="ns"></b>شيوخ</div><div><b id="nm"></b>مصاحف</div><div><b>114</b>سورة</div></div>
 </section>
+<section class="block" id="today"></section>
+<section class="block wide"><h2>الشيوخ</h2><div class="marquee"><div class="track" id="track"></div></div></section>
+<section class="block wide"><h2>المصاحف</h2><div class="marquee"><div class="track back" id="track2"></div></div></section>
 <section class="features">
-  <div><i class="fa-solid fa-headphones"></i><h3>استماع متواصل</h3><p>تنتقل التلاوة إلى السورة التالية تلقائيا.</p></div>
+  <div><i class="fa-solid fa-headphones"></i><h3>استماع متواصل</h3><p>من زر التكرار: كرر السورة أو شغّل السور ورا بعض.</p></div>
   <div><i class="fa-solid fa-download"></i><h3>تنزيل سهل</h3><p>نزّل سورة واحدة أو المصحف كاملا.</p></div>
   <div><i class="fa-solid fa-layer-group"></i><h3>أكثر من مصحف</h3><p>تنقّل بين المصاحف من شريط واحد.</p></div>
-</section>
-<section class="about">
-  <h2>تلاوات الشيخ محمد جبريل</h2>
-  <p>مكتبة المصاحف الصوتية تجمع تلاوات القرآن الكريم بصوت الشيخ محمد جبريل في مكان واحد، للاستماع المباشر أو التنزيل بصيغة MP3.</p>
-  <h3>مصاحف التراويح والقيام</h3>
-  <div class="years"><a href="#t-1997">تراويح وقيام 1997</a><a href="#t-1999">تراويح وقيام 1999</a><a href="#t-2000">تراويح وقيام 2000</a><a href="#t-2001">تراويح وقيام 2001</a><a href="#t-2002">تراويح وقيام 2002</a><a href="#t-2003">تراويح وقيام 2003</a><a href="#t-2004">تراويح وقيام 2004</a><a href="#t-2005">تراويح وقيام 2005</a><a href="#t-2006">تراويح وقيام 2006</a><a href="#t-2007">تراويح وقيام 2007</a><a href="#t-2008">تراويح وقيام 2008</a><a href="#t-2009">تراويح وقيام 2009</a><a href="#t-2010">تراويح وقيام 2010</a><a href="#t-2011">تراويح وقيام 2011</a><a href="#t-2012">تراويح وقيام 2012</a><a href="#t-2013">تراويح وقيام 2013</a><a href="#t-2015">تراويح وقيام 2015</a><a href="#t-2019">تراويح وقيام 2019</a><a href="#t-2025">تراويح وقيام 2025</a></div>
-  <h3>المصاحف العامة</h3>
-  <p>التراويح بالقصر، التراويح بالتوسط، مصحف شعبة عن عاصم، مصحف المراجعة، مصحف القصر 1989، مصحف المتوسط 1998.</p>
 </section>
 </div>
 <main>
   <div class="page" id="p-mushafs" hidden>
     <div class="chooser"></div>
-    <h2>المصاحف العامة</h2>
+    <h2>المصاحف المرتلة</h2>
     <div class="row tabs" id="sheikhs"></div>
     <div class="arches" id="mushafs"></div>
+  </div>
+  <div class="page" id="p-readers" hidden>
+    <h2 style="text-align:center">الشيوخ</h2>
+    <div class="readers" id="readers"></div>
   </div>
   <div class="page" id="p-taraweeh" hidden>
     <div class="chooser"></div>
@@ -285,6 +332,7 @@ body{background-image:radial-gradient(#d9ad4a1f 1.2px,transparent 1.6px);backgro
       <button id="stop" class="red" hidden><i class="fa-solid fa-stop"></i> إيقاف</button>
     </div>
     <p id="msg" role="status"></p>
+    <div class="khatma" id="khatma"><div class="bar"><i id="kfill"></i></div><span id="ktext"></span><button id="kreset" class="ghost">ختمة جديدة</button></div>
     <div class="surahs" id="surahs"></div>
   </div>
 </main>
@@ -321,7 +369,9 @@ const HASH = 'a96b06d9951afb88eccdc1d8fb6758ed894fb980b5c8773fc1b23fc01022c2a3';
 const STATS_URL = 'https://zysopvdfyxazltxyjbio.supabase.co';
 const STATS_KEY = 'sb_publishable_OdhtkCOODfN_o-yddm7B7g_Ic383srg';
 // روابط الصوت التي ينزل منها الملف مباشرة عن طريق vercel.json
-const PROXIES = { 'https://media.radiojebril.net/sounds/high/holy_quran/': '/dl/', 'https://media.radiojebril.net/sounds/high/taraweeh/': '/dl-t/' };
+// ضع هنا رابط Cloudflare Worker (بدون / في الآخر) حتى لا يمر الصوت من Vercel
+const WORKER = 'https://quran-dl.mohamedemadmaxplas.workers.dev';
+const PROXIES = { 'https://media.radiojebril.net/sounds/high/holy_quran/': WORKER + '/dl/', 'https://media.radiojebril.net/sounds/high/taraweeh/': WORKER + '/dl-t/' };
 const SECRET_WORD = 'adminmohamed';
 const $ = id => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
@@ -352,6 +402,9 @@ function render() {
   $('back').href = mode === 't' ? '#taraweeh' : '#mushafs';
   $('years').replaceChildren(...TARAWEEH.map(m => el('a', { className: 'arch year', href: '#t-' + m.year }, el('span', { className: 'fa-solid fa-moon' }), el('b', {}, String(m.year)), el('small', {}, avail[m.year] ? avail[m.year].length + ' سورة' : 'تراويح وقيام'))));
   choosers();
+  home();
+  mushafStrip();
+  today();
   $('ns').textContent = data.sheikhs.length;
   $('nm').textContent = data.sheikhs.reduce((n, x) => n + x.mushafs.length, TARAWEEH.length);
   list();
@@ -363,31 +416,118 @@ function list() {
       el('button', { className: 'icon', ariaLabel: 'استماع ' + n, onclick: () => play(m, i) }, el('i', { className: 'fa-solid fa-play' })),
       el('button', { className: 'icon ghost', ariaLabel: 'تنزيل ' + n, onclick: () => download(m, i) }, el('i', { className: 'fa-solid fa-download' })));
     card.dataset.url = fileUrl(m, i);
+    const done = heardSet(m).has(i);
+    const tick = el('button', { className: 'icon tick' + (done ? '' : ' ghost'), ariaLabel: 'تمت قراءة سورة ' + n, ariaPressed: String(done), onclick: () => { setHeard(m, i, !heardSet(m).has(i)); list(); } }, el('i', { className: 'fa-solid fa-check' }));
+    card.append(tick);
     card.style.animationDelay = Math.min(i, 24) * 30 + 'ms';
     return card;
   }));
   status();
   mark();
+  khatma();
 }
 
-// Two linked lists: the section first, then the mushaf inside it
+// Home: a card for every reader, then a strip of mushafs that keeps moving
+function openMushaf(i, j) { sh = i; mode = 'g'; mu = j; $('search').value = ''; render(); location.hash = 'surahs'; }
+function home() {
+  const list = data.sheikhs.map((x, i) => ({
+    name: x.name, photo: x.photo,
+    count: x.mushafs.length + (x.name.includes('جبريل') ? TARAWEEH.length : 0),
+    go: () => { sh = i; mu = 0; mode = 'g'; render(); location.hash = 'mushafs'; } }));
+  const card = (x, copy) => {
+    const face = x.photo ? el('img', { src: x.photo, alt: x.name, loading: 'lazy' }) : el('i', { className: 'fa-solid fa-microphone-lines' });
+    return el('button', { className: 'reader', onclick: x.go, tabIndex: copy ? -1 : 0, ariaHidden: copy ? 'true' : null },
+      el('span', { className: 'face' }, face), el('b', {}, x.name), el('small', {}, x.count + ' مصحف'));
+  };
+  $('readers').replaceChildren(...list.map(x => card(x)));
+  // Repeat the names until the strip is wider than the screen, then double it so it loops
+  if (!list.length) { $('track').replaceChildren(); return; }
+  const half = Array.from({ length: Math.max(1, Math.ceil(8 / list.length)) }, () => list).flat();
+  $('track').replaceChildren(...half.map((x, k) => card(x, k >= list.length)), ...half.map(x => card(x, true)));
+  $('track').style.animationDuration = half.length * 4 + 's';
+}
+
+// Second strip: every mushaf, moving the opposite way
+function mushafStrip() {
+  const items = [
+    ...data.sheikhs.flatMap((x, i) => x.mushafs.map((m, j) => ({ icon: 'book-quran', name: m.name, by: x.name, go: () => openMushaf(i, j) }))),
+    ...TARAWEEH.map(m => ({ icon: 'moon', name: m.name, by: m.sheikh, go: () => location.hash = 't-' + m.year }))];
+  const card = (x, copy) => el('button', { className: 'slidecard', onclick: x.go, tabIndex: copy ? -1 : 0, ariaHidden: copy ? 'true' : null },
+    el('i', { className: 'fa-solid fa-' + x.icon }), el('b', {}, x.name), el('small', {}, x.by));
+  $('track2').replaceChildren(...items.map(x => card(x)), ...items.map(x => card(x, true)));
+  $('track2').style.animationDuration = items.length * 3.5 + 's';
+}
+
+// ---------- Khatma: the surahs finished in each mushaf, kept on this device ----------
+const readKhatma = () => { try { return JSON.parse(localStorage.getItem('quran-khatma')) || {}; } catch { return {}; } };
+let khatmaData = readKhatma();
+const heardSet = m => new Set(khatmaData[m.url] || []);
+function setHeard(m, i, on) {
+  const set = heardSet(m);
+  on ? set.add(i) : set.delete(i);
+  khatmaData[m.url] = [...set];
+  try { localStorage.setItem('quran-khatma', JSON.stringify(khatmaData)); } catch {}
+}
+function khatma() {
+  const m = mushaf(), nums = m ? numsOf(m) : [];
+  $('khatma').hidden = !nums.length;
+  if (!nums.length) return;
+  const set = heardSet(m), count = nums.filter(i => set.has(i)).length;
+  $('kfill').style.width = count / nums.length * 100 + '%';
+  $('ktext').textContent = count === nums.length ? 'أتممت الختمة، تقبل الله منك' : 'ختمتك: ' + count + ' من ' + nums.length + ' سورة';
+  $('kreset').hidden = !count;
+}
+$('kreset').onclick = () => {
+  const m = mushaf();
+  if (m && confirm('هل تريد بدء ختمة جديدة لهذا المصحف؟')) { delete khatmaData[m.url]; try { localStorage.setItem('quran-khatma', JSON.stringify(khatmaData)); } catch {} list(); }
+};
+
+// ---------- Surah of the day (Al-Kahf on Fridays) ----------
+function today() {
+  const x = data.sheikhs.find(x => x.mushafs.length);
+  $('today').hidden = !x;
+  if (!x) return;
+  const d = new Date(), friday = d.getDay() === 5;
+  const n = friday ? 18 : Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000) % 114 + 1;
+  $('today').replaceChildren(el('div', { className: 'daily' },
+    el('small', {}, friday ? 'سورة الجمعة' : 'سورة اليوم'), el('b', {}, 'سورة ' + NAMES[n - 1]), el('span', {}, 'بصوت ' + x.name),
+    el('button', { onclick: () => play(x.mushafs[0], n) }, el('i', { className: 'fa-solid fa-play' }), ' استمع الآن')));
+}
+
+// A dropdown that opens with its rows arriving one after another
+function picker(label, rows, pick, disabled) {
+  const menu = el('div', { className: 'menu' }, ...rows.map(([v, name], k) => {
+    const b = el('button', { type: 'button', onclick: () => { b.classList.add('picked'); setTimeout(() => { box.classList.remove('open'); pick(v, name); }, 260); } }, name);
+    b.style.animationDelay = Math.min(k, 14) * 35 + 'ms';
+    return b;
+  }));
+  const text = el('span', {}, label);
+  const head = el('button', { type: 'button', className: 'phead2', disabled: !!disabled, onclick: () => {
+    const open = !box.classList.contains('open');
+    for (const p of document.querySelectorAll('.picker')) p.classList.remove('open');
+    box.classList.toggle('open', open);
+  } }, text, el('i', { className: 'fa-solid fa-chevron-down' }));
+  const box = el('div', { className: 'picker' }, head, menu);
+  box.label = text;
+  return box;
+}
+document.addEventListener('click', e => { if (!e.target.closest('.picker')) for (const p of document.querySelectorAll('.picker')) p.classList.remove('open'); });
 function choosers() {
   for (const box of document.querySelectorAll('.chooser')) {
-    const kind = el('select', { ariaLabel: 'القسم' }, el('option', { value: '' }, 'اختر القسم'), el('option', { value: 't' }, 'التراويح والقيام'), el('option', { value: 'g' }, 'المصاحف العامة'));
-    const item = el('select', { ariaLabel: 'المصحف', disabled: true }, el('option', { value: '' }, 'اختر المصحف'));
-    kind.onchange = () => {
-      const rows = kind.value === 't' ? TARAWEEH.map(m => [m.year, m.name]) : kind.value === 'g' && sheikh() ? sheikh().mushafs.map((m, i) => [i, m.name]) : [];
-      item.replaceChildren(el('option', { value: '' }, kind.value === 't' ? 'اختر السنة' : 'اختر المصحف'), ...rows.map(([v, n]) => el('option', { value: v }, n)));
-      item.disabled = !rows.length;
-    };
-    item.onchange = () => {
-      if (!item.value) return;
-      $('search').value = '';
-      let hash = 't-' + item.value;
-      if (kind.value === 'g') { mode = 'g'; mu = +item.value; hash = 'surahs'; render(); }
-      if (location.hash === '#' + hash) route(); else location.hash = hash;
-    };
-    box.replaceChildren(el('label', {}, el('span', {}, '١. القسم'), kind), el('label', {}, el('span', {}, '٢. المصحف'), item));
+    let second = picker('اختر المصحف', [], () => {}, true);
+    const first = picker('اختر القسم', [['g', 'المصاحف المرتلة'], ['t', 'التراويح والقيام']], (kind, name) => {
+      first.label.textContent = name;
+      const rows = kind === 't' ? TARAWEEH.map(m => [m.year, m.name]) : sheikh() ? sheikh().mushafs.map((m, i) => [i, m.name]) : [];
+      const next = picker(kind === 't' ? 'اختر السنة' : 'اختر المصحف', rows, v => {
+        $('search').value = '';
+        if (kind === 't') location.hash = 't-' + v;
+        else { mode = 'g'; mu = v; render(); location.hash = 'surahs'; }
+      }, !rows.length);
+      second.replaceWith(next);
+      second = next;
+      if (rows.length) next.classList.add('open');
+    });
+    box.replaceChildren(first, second);
   }
 }
 
@@ -454,7 +594,7 @@ function status() {
 // Player
 const audio = $('audio');
 const SPEEDS = [1, 1.25, 1.5, 0.75];
-let playing, speed = 0, repeat = false, heard = false;
+let playing, speed = 0, repeat = 0, heard = false;
 const time = t => isFinite(t) ? Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0') : '0:00';
 const icon = (id, name) => $(id).firstElementChild.className = 'fa-solid fa-' + name;
 function mark() {
@@ -484,10 +624,20 @@ audio.onplaying = () => { icon('pp', 'pause'); if (!heard && playing) { heard = 
 audio.onerror = () => { if (audio.getAttribute('src')) { icon('pp', 'play'); $('from').textContent = 'تعذر تشغيل السورة. تأكد من الرابط والإنترنت.'; } };
 audio.onloadedmetadata = () => $('dur').textContent = time(audio.duration);
 audio.ontimeupdate = () => { $('cur').textContent = time(audio.currentTime); if (audio.duration) $('seek').value = audio.currentTime / audio.duration * 1000; };
-audio.onended = () => step(1);
+audio.onended = () => {
+  if (playing) { setHeard(...playing, true); if (mushaf() === playing[0]) list(); }
+  if (repeat === 2) step(1);
+};
 $('seek').oninput = () => { if (audio.duration) audio.currentTime = $('seek').value / 1000 * audio.duration; };
 $('vol').oninput = () => audio.volume = $('vol').value;
-$('loop').onclick = () => { repeat = !repeat; audio.loop = repeat; $('loop').classList.toggle('active', repeat); };
+$('loop').onclick = () => {
+  repeat = (repeat + 1) % 3;
+  audio.loop = repeat === 1;
+  $('loop').classList.toggle('active', repeat > 0);
+  icon('loop', repeat === 2 ? 'list-ol' : 'repeat');
+  $('loop').ariaLabel = ['التكرار متوقف', 'تكرار السورة', 'تشغيل السور بالترتيب'][repeat];
+  toast(['تم إيقاف التكرار', 'تكرار السورة الحالية', 'تشغيل السور ورا بعض'][repeat]);
+};
 $('speed').onclick = () => { speed = (speed + 1) % SPEEDS.length; audio.playbackRate = SPEEDS[speed]; $('speed').textContent = SPEEDS[speed] + 'x'; };
 $('shut').onclick = () => { audio.pause(); audio.removeAttribute('src'); audio.load(); playing = null; $('player').hidden = true; mark(); };
 
@@ -503,7 +653,7 @@ function route() {
   if (year && YEARS.includes(+year[1])) { mode = 't'; ti = YEARS.indexOf(+year[1]); page = 'surahs'; render(); scan(mushaf()); list(); }
   else if (page === 'surahs' && mode === 't') { mode = 'g'; render(); }
   if (/^admin(-sheikhs|-links)?$/.test(page)) { sub = page; page = 'admin'; }
-  if (!['mushafs', 'taraweeh', 'surahs', 'admin'].includes(page)) page = 'home';
+  if (!['mushafs', 'readers', 'taraweeh', 'surahs', 'admin'].includes(page)) page = 'home';
   if (page === 'admin' && !password) page = 'home';
   if (page === 'surahs' && !mushaf()) page = 'mushafs';
   for (const n of document.querySelectorAll('.page')) n.hidden = n.id !== 'p-' + page;
@@ -511,7 +661,7 @@ function route() {
   for (const n of document.querySelectorAll('.sub')) n.hidden = n.id !== 'a-' + sub;
   for (const a of document.querySelectorAll('.anav a')) a.classList.toggle('on', a.hash === '#' + sub);
   const site = 'مكتبة المصاحف الصوتية';
-  document.title = page === 'surahs' && mushaf() ? mushaf().name + ' | ' + site : site + ' | تلاوات الشيخ محمد جبريل';
+  document.title = page === 'surahs' && mushaf() ? mushaf().name + ' | ' + site : 'القرآن الكريم بصوت الشيخ محمد جبريل mp3 | استماع وتحميل';
   menu(false);
   scrollTo(0, 0);
 }
@@ -670,7 +820,7 @@ async function download(m, i) {
   busy.add(key);
   toast('جاري تجهيز سورة ' + NAMES[i - 1] + '...', true);
   try {
-    if (await viaProxy(m, i)) saveAs(proxyUrl(m, i), fileName(i));
+    if (await viaProxy(m, i)) saveAs(proxyUrl(m, i) + (WORKER ? '?name=' + encodeURIComponent(fileName(i)) : ''), fileName(i));
     else {
       // Without the proxy: read the file here, only works if the audio server allows it
       const r = await fetch(key);
