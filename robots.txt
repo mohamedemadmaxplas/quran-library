@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /dl/
+Disallow: /dl-t/
+Sitemap: https://quran-library-rho.vercel.app/sitemap.xml
